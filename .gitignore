@@ -1,0 +1,17 @@
+data/*
+!data/*.dvc
+.venv/
+env/
+mlruns/
+mlflow_store/
+mlflow.db
+*.pth
+submission.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+uv.lock
+pyproject.toml
+Thumbs.db
+original.pth
+quantized.pth
